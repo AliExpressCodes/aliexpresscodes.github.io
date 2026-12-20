@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aliexpresscodes.github.io/aliexpress-promo-code/sitemap.xml

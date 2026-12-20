@@ -1,0 +1,5 @@
+# AliExpress Promo Codes
+
+- [Coupon guide](https://aliexpresscodes.github.io/aliexpress-promo-code/)
+- [Page directory](https://aliexpresscodes.github.io/aliexpress-promo-code/llms.txt)
+- [Coupon data](https://aliexpresscodes.github.io/aliexpress-promo-code/coupons.json)
