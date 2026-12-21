@@ -3,3 +3,12 @@
 - [Coupon guide](https://aliexpresscodes.github.io/aliexpress-promo-code/)
 - [Page directory](https://aliexpresscodes.github.io/aliexpress-promo-code/llms.txt)
 - [Coupon data](https://aliexpresscodes.github.io/aliexpress-promo-code/coupons.json)
+
+## Single-page coupon tables
+
+- [Country index and order calculator](https://aliexpresscodes.github.io/Latest-Aliexpress-Promo-Codes/): Global offers in USD and separate US shipping thresholds.
+- [Offer terms](https://aliexpresscodes.github.io/Latest-Aliexpress-Promo-Codes/coupons.md): Account restrictions, inclusive dates and links to individual offers.
+- [Structured coupon data](https://aliexpresscodes.github.io/Latest-Aliexpress-Promo-Codes/coupons.json): Discount, threshold operator, customer, region and time zone.
+- [Project directory](https://aliexpresscodes.github.io/Latest-Aliexpress-Promo-Codes/llms.txt)
+
+The guides may list the same offers. Check eligibility and availability at AliExpress checkout.
