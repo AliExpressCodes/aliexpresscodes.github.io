@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://aliexpresscodes.github.io/aliexpress-promo-code/sitemap.xml
+Sitemap: https://aliexpresscodes.github.io/Latest-Aliexpress-Promo-Codes/sitemap.xml
