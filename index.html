@@ -35,7 +35,12 @@
     nav a:hover { border-color: #0969da }
     nav strong { font-size: 1.25rem; display: flex; justify-content: space-between; gap: 8px }
     nav span { display: block; margin-top: 10px; color: #37495c; font-size: 1rem }
-    h2 { font-size: 1.25rem; margin: 0 0 8px }
+    h2 { font-size: 1.35rem; margin: 34px 0 8px; line-height: 1.3 }
+    h3 { font-size: 1.08rem; margin: 21px 0 4px; line-height: 1.4 }
+    .destinations { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr)); gap: 0 18px; margin-top: 10px }
+    .destinations a { font-size: 1rem; font-weight: 600 }
+    .example { margin: 18px 0; padding: 14px 20px; border-left: 4px solid #0969da; background: #f1f7ff }
+    .example strong { color: #162739 }
     ul { list-style: none; margin: 0; padding: 0 }
     li { border-bottom: 1px solid #e0e6ed }
     li a { display: block; padding: 11px 0 }
@@ -66,9 +71,42 @@
         <span>Compare Global and US offers on one page. Enter your subtotal to find a matching code and estimate your savings.</span>
       </a>
     </nav>
+    <section aria-labelledby="country-guides">
+      <h2 id="country-guides">Find your delivery country</h2>
+      <p>Choose the country where the parcel will arrive. If you’re sending a gift abroad, use the recipient’s address when checking which offers apply. Each guide explains the order minimums and how to enter a code at checkout.</p>
+      <ul class="destinations">
+        <li><a href="/aliexpress-promo-code/pt-BR/" hreflang="pt-BR">Brazil · Português</a></li>
+        <li><a href="/aliexpress-promo-code/en-CA/" hreflang="en-CA">Canada · English</a></li>
+        <li><a href="/aliexpress-promo-code/fr-CA/" hreflang="fr-CA">Canada · Français</a></li>
+        <li><a href="/aliexpress-promo-code/fr-FR/" hreflang="fr-FR">France · Français</a></li>
+        <li><a href="/aliexpress-promo-code/de-DE/" hreflang="de-DE">Germany · Deutsch</a></li>
+        <li><a href="/aliexpress-promo-code/it-IT/" hreflang="it-IT">Italy · Italiano</a></li>
+        <li><a href="/aliexpress-promo-code/es-MX/" hreflang="es-MX">Mexico · Español</a></li>
+        <li><a href="/aliexpress-promo-code/pl-PL/" hreflang="pl-PL">Poland · Polski</a></li>
+        <li><a href="/aliexpress-promo-code/ar-SA/" hreflang="ar-SA">Saudi Arabia · <bdi lang="ar">العربية</bdi></a></li>
+        <li><a href="/aliexpress-promo-code/es-ES/" hreflang="es-ES">Spain · Español</a></li>
+        <li><a href="/aliexpress-promo-code/uk-UA/" hreflang="uk-UA">Ukraine · Українська</a></li>
+        <li><a href="/aliexpress-promo-code/en-GB/" hreflang="en-GB">United Kingdom</a></li>
+        <li><a href="/aliexpress-promo-code/en-US/" hreflang="en-US">United States</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="compare">
+      <h2 id="compare">How to choose a coupon for your order</h2>
+      <h3>Check your account and shipping address</h3>
+      <p>If you’ve placed an order before, look for returning customer offers. The same code can give a different discount on a first order. For a US delivery, check the US table first. A Global code may also be worth trying if the checkout accepts it for your address.</p>
+      <h3>Compare the eligible subtotal with the minimum</h3>
+      <p>Start with the price of qualifying items after store discounts. Leave out delivery fees and tax. If your cart shows euros or another currency, check the equivalent in USD before entering the amount in the calculator.</p>
+      <div class="example">
+        <p>Suppose a $3 store coupon brings a $62 basket down to <strong>$59</strong>. That meets a minimum of “$59 or more.” An offer that says “over $59” needs at least <strong>$59.01</strong>. Adding $4 in shipping won’t close the gap.</p>
+      </div>
+      <h3>Check the end date in the offer’s time zone</h3>
+      <p>Look for UTC or Pacific Time (PT) beside the campaign dates. If you’re ordering close to midnight, the date where you live may differ from the campaign date. A code can also run out before the listed end date.</p>
+      <h3>Compare what you’ll actually pay</h3>
+      <p>Apply one code at a time and check the final total. If adding an $8 item unlocks an extra $5 discount, you’ll still spend $3 more before tax and shipping. Keep the extra item only if you want it.</p>
+    </section>
     <h2>Shopping and checkout help</h2>
     <ul>
-      <li><a href="/aliexpress-promo-code/en-US/">See codes for US shipping addresses</a></li>
+      <li><a href="/aliexpress-promo-code/coupon-calculator/">Estimate your savings with the coupon calculator</a></li>
       <li><a href="/aliexpress-promo-code/new-user/">Check first-order discounts</a></li>
       <li><a href="/aliexpress-promo-code/coupon-not-working/">Find out why a code was declined</a></li>
     </ul>
